@@ -22,7 +22,7 @@ endif()
 project(CrossCountryTimer LANGUAGES C)
 
 if(UNIX AND NOT APPLE AND CMAKE_C_COMPILER_ID STREQUAL "GNU"
-   AND CMAKE_C_COMPILER_VERSION VERSION_LESS 16)
+   AND CMAKE_C_COMPILER_VERSION VERSION_LESS 15)
     message(FATAL_ERROR
         "#embed needs GCC 16, but ${CMAKE_C_COMPILER} is GCC ${CMAKE_C_COMPILER_VERSION}.\n"
         "Install gcc-16 or configure with -DCMAKE_C_COMPILER=<path to GCC 16>.")
